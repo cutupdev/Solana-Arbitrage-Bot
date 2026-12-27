@@ -3,7 +3,7 @@
 This is an arbitrage trading bot running on Solana blockchain using Jupiter aggregator for token swaps.
 To boost bot speed and performance, I have developed this bot using Rust programming language.
 The bot monitors large trades in real-time using Helius Laserstream (GRPC) and executes profitable arbitrage opportunities by detecting price differences across different DEX routes.
-If you want, I can offer full version and can develop customized advanced project[Advantage: GRPC for tx fetching, direct dex swap, Rust language, multiple relayer services].
+If you want, I can offer full version and can develop customized advanced project[Advantage: GRPC for tx fetching, direct dex swap, Rust language, multiple relayer services]. Feel free to reach out of me when you need full script and custom requirement[Whatsapp: https://wa.me/18107102100, Telegram: https://t.me/JanusCutup, gmail: devcutup@gmail.com].
 
 
 
@@ -154,7 +154,8 @@ protect_key = true
 
 
 
-### Contact Information
-- Telegram: https://t.me/DevCutup
-- Whatsapp: https://wa.me/13137423660
+### Contacts
+- Gmail: devcutup@gmail.com
+- Telegram: https://t.me/JanusCutup
+- Whatsapp: https://wa.me/18107102100
 - Twitter: https://x.com/devcutup
